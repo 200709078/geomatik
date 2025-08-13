@@ -1,0 +1,142 @@
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  font-family: Inter, Arial, sans-serif;
+}
+
+.app {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  position: relative;
+}
+
+/* Sol menü */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 320px;
+  height: 100%;
+  background: #f9f9f9;
+  border-right: 1px solid #ddd;
+  padding: 10px;
+  box-sizing: border-box;
+  z-index: 10;
+  overflow-y: auto;
+}
+
+/* Canvas kapsayıcı */
+.canvas-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  /* Menü genişliği kadar sağa kaydır */
+  width: 100vw;
+  height: 100vh;
+  z-index: 1;
+}
+
+.tool-btn {
+  flex: 1;
+  padding: 10px 0;
+  background: #f5f7fa;
+  color: #1976d2;
+  border: 2px solid #e3e7ef;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.15s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  box-shadow: none;
+  letter-spacing: 0.5px;
+}
+
+.tool-btn.active {
+  background: #ff9800;
+  color: #fff;
+  border: 2px solid #ff9800;
+  box-shadow: 0 2px 8px #ff980033;
+}
+.tool-btn-group {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.tool-btn-icon {
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.equation-input-group {
+  margin-bottom: 16px;
+}
+
+.equation-label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.equation-input-wrapper {
+  display: flex;
+  align-items: center;
+  background: #f5f7fa;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px #0001;
+  padding: 4px 10px;
+  border: 1.5px solid #1976d2;
+  opacity: 1;
+  transition: border 0.2s, opacity 0.2s;
+}
+
+.equation-input-wrapper.disabled {
+  border: 1px solid #ccc;
+  opacity: 0.6;
+}
+
+.equation-input-icon {
+  color: #1976d2;
+  font-size: 18px;
+  margin-right: 6px;
+}
+
+.equation-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 16px;
+  color: #222;
+  padding: 6px 0;
+  cursor: text;
+}
+
+.equation-input:disabled {
+  cursor: not-allowed;
+}
+
+.clear-btn {
+  margin-top: 20px;
+  padding: 12px 0;
+  background: #e53935;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  width: 100%;
+  font-size: 16px;
+  box-shadow: 0 2px 8px #e5393522;
+  letter-spacing: 0.5px;
+  transition: background 0.15s;
+}
